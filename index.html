@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <script src="script.js" defer> </script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <section>
+        <div class="container">
+        <p id="countDown">00:00:00</p>
+        <div class="buttons">
+            <button class="start-btn" title="Start">
+                <i class="fa-solid fa-play"></i>
+            </button>
+             <button class="stop-btn" title="Stop">
+                <i class="fa-solid fa-pause"></i>
+             </button>
+            <button class="reset-btn" title="Reset">
+                <i class="fa-solid fa-rotate"></i>
+            </button>
+            <button class="time-btn" title="Get Time">
+                <i class="fa-solid fa-flag-checkered"></i>
+            </button>
+            <button class="clear-btn" title="Clear All">
+               <i class="fa-regular fa-trash-can"></i>
+            </button>
+        </div>
+        </div>
+        <!-- When clicked on getTime , the data is stored in.. -->
+        <div class="resetValue"></div> 
+    </section>
+</body>
+</html>
